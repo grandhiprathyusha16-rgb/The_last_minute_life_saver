@@ -1,0 +1,8 @@
+{
+  "name": "The Last-Minute Life Saver",
+  "description": "A proactive, high-urgency AI productivity companion that forces you to act before deadlines are missed, offering real-time AI prioritizations, autonomous scheduling, and direct focus states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
